@@ -1,15 +1,21 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/420-514-MV-Collecte-MercatoIQ/.github/main/profile/logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/420-514-MV-Collecte-MercatoIQ/.github/main/profile/logo-light.svg">
+  <img alt="MercatoIQ" src="https://raw.githubusercontent.com/420-514-MV-Collecte-MercatoIQ/.github/main/profile/logo-light.svg" width="56" height="56">
+</picture>
+
 # MercatoIQ
 
 **European Football Performance & Financial Intelligence Platform**  
 *Course 420-514-MV, Collecte et traitement de données (Cégep Marie-Victorin)*
 
-[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![NestJS](https://img.shields.io/badge/NestJS-10-E0234E?style=flat-square&logo=nestjs&logoColor=white)](https://nestjs.com/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-7-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=flat-square&logo=redis&logoColor=white)](https://redis.io/)
+[![Python](https://img.shields.io/badge/Python-3.11+-1E293B?style=flat-square&logo=python&logoColor=3776AB&labelColor=0F172A)](https://www.python.org/)
+[![NestJS](https://img.shields.io/badge/NestJS-10-1E293B?style=flat-square&logo=nestjs&logoColor=E0234E&labelColor=0F172A)](https://nestjs.com/)
+[![React](https://img.shields.io/badge/React-19-1E293B?style=flat-square&logo=react&logoColor=61DAFB&labelColor=0F172A)](https://react.dev/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-7-1E293B?style=flat-square&logo=mongodb&logoColor=47A248&labelColor=0F172A)](https://www.mongodb.com/)
+[![Redis](https://img.shields.io/badge/Redis-7-1E293B?style=flat-square&logo=redis&logoColor=DC382D&labelColor=0F172A)](https://redis.io/)
 
 </div>
 
